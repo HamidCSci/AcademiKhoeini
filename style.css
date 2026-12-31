@@ -342,3 +342,81 @@ footer {
     justify-content: center;
   }
 }
+/* Page Header (for Courses, Articles) */
+.page-header {
+  padding: 70px 0 40px;
+}
+
+.page-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+}
+
+.page-header p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  max-width: 600px;
+}
+
+/* Single Article Page Template */
+.article-container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 70px 0 100px;
+}
+
+.article-meta {
+  color: var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.article-container h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
+
+.article-body {
+  color: #d4d4d8;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.article-body h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--text-main);
+  font-size: 1.7rem;
+  margin: 40px 0 16px;
+}
+
+.article-body p {
+  margin-bottom: 20px;
+}
+
+.article-body pre {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  overflow-x: auto;
+  margin: 24px 0;
+  color: #e4e4e7;
+  font-size: 0.9rem;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.88rem;
+  margin-bottom: 32px;
+}
+
+.back-link:hover {
+  opacity: 0.8;
+}
